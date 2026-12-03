@@ -1,0 +1,21 @@
+0:00 Intro
+0:21 Tech stack
+1:22 Starting the servers
+1:49 Demo: rider sign-up
+2:29 Demo: driver onboarding
+3:22 Demo: booking a ride, live
+5:55 Demo: interactive API docs
+6:13 Inside the backend
+6:18 Architecture
+7:09 Project layout
+7:38 Request lifecycle
+8:58 Authentication & sessions
+9:44 Data model & PostGIS
+10:47 Ride state machine & row locks
+11:35 Pricing strategy & OSRM
+12:10 Driver matching with PostGIS
+12:54 Payments & wallets
+13:27 Real-time STOMP broker
+14:37 Errors & validation
+15:22 Configuration & startup
+15:58 Recap

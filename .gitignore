@@ -1,0 +1,14 @@
+### Python ###
+.venv/
+__pycache__/
+*.py[cod]
+
+### IDEs ###
+.idea/
+.vscode/
+
+### Secrets ###
+.env
+
+### Frontend (separate project) ###
+RideApp-frontend/
